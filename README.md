@@ -19,6 +19,9 @@
   <a href="https://www.geeksforgeeks.org/profile/ankitapat9ynr">
     <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
   </a>
+  <a href="https://www.codechef.com/users/ankita_147">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -26,12 +29,13 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,git,github" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,js,html,css,react,git,github" />
 </p>
 
 ## 🌱 Currently Exploring
 
 - Data Structures and Algorithms
+- Competitive Programming — [CodeChef](https://www.codechef.com/users/ankita_147)
 - React and frontend development
 - Open-source contributions
 - Backend engineering
