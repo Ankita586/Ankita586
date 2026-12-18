@@ -35,7 +35,7 @@
 ## 🌱 Currently Exploring
 
 - Data Structures and Algorithms
-- Competitive Programming — [CodeChef](https://www.codechef.com/users/ankita_147)
+- Competitive Programming
 - React and frontend development
 - Open-source contributions
 - Backend engineering
